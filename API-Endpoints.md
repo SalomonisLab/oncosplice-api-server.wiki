@@ -1,4 +1,4 @@
-### 1. .../api/datasets/samples
+### 1. .../api/datasets/sampleData
 > `Post request(JSON)`:>  "data": { "GBM" }
 > - Outputs all the samples, ranges for selected cancer.
 
