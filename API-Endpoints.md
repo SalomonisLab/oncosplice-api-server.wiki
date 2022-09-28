@@ -1,5 +1,7 @@
-### 1. .../api/datasets/ui
+### 1. .../api/datasets/samples
 > `Post request(JSON)`:>  "data": { "GBM" }
+> - Outputs all the samples, ranges for selected cancer.
+
 ### 2. .../api/datasets/samples
 > `Post request(JSON)`:>  "data": {
 > 		"cancerType": "GBM",
